@@ -1,0 +1,6 @@
+pmid,first_author,year,participants_n,weeks,design,lower_load,higher_load,hypertrophy_measure,lower_change_pct,higher_change_pct,reported_load_effect,source_url
+22518835,Mitchell,2012,18,10,Within participant,"30% 1RM, 3 sets","80% 1RM, 3 sets",MRI muscle volume,6.8,7.2,No clear difference,https://pubmed.ncbi.nlm.nih.gov/22518835/
+25853914,Schoenfeld,2015,18,8,Parallel groups,25–35 reps/set,8–12 reps/set,Quadriceps muscle thickness,9.5,9.3,No clear difference,https://pubmed.ncbi.nlm.nih.gov/25853914/
+27174923,Morton,2016,49,12,Parallel groups,About 30–50% 1RM,About 75–90% 1RM,Type I and II muscle fiber cross-sectional area,,,No clear difference,https://pubmed.ncbi.nlm.nih.gov/27174923/
+27350928,Fink,2016,21,8,Parallel groups,30% 1RM,80% 1RM,MRI elbow flexor cross-sectional area,9.4,9.1,No clear difference,https://pubmed.ncbi.nlm.nih.gov/27350928/
+41474371,Lees,2025,20,10,Within participant,About 30–40% 1RM,About 70–80% 1RM,Ultrasound muscle size and muscle biopsy measures,,,No clear difference,https://pubmed.ncbi.nlm.nih.gov/41474371/
